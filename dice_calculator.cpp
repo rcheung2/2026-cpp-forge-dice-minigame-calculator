@@ -1,5 +1,7 @@
 #include <iostream>
 
+// code begins here
+
 class five_dice{
 public:
 	five_dice();
@@ -426,3 +428,5 @@ int main(){
 	
 	return 0;
 }
+
+//code ends here
