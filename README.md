@@ -9,7 +9,7 @@ The program will display the expected values of keeping various groups of dice i
 
 Here is an example output:
 
-'''
+`
 Enter your five dice. (separated by spaces)
 1 2 3 4 5
 Current score: 9
@@ -25,7 +25,7 @@ Recommended: keeping everything.
 Expected score: 9
 
 Press Ctrl+C to close the program.
-'''
+`
 
 # Step-by-Step Usage Instructions
 
