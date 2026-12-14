@@ -29,7 +29,7 @@ Press Ctrl+C to close the program.
 
 # Step-by-Step Usage Instructions
 
-1. Compile the binary file from the .cpp file (or use the provided .exe in this repository)
+1. Compile the binary file from the .cpp file (you can also use the provided .exe in this repository if you are on Windows)
 2. Run the binary file, which will show up in a terminal.
 3. Input your five dice into the program.
 4. Use the expected values of the outputs as you wish.
