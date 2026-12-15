@@ -7,7 +7,7 @@ Disclaimer: I do not play Forge of Empires, but my brother does, and he showed m
 
 There is also an image of some sketch work I did when planning out part of the project. It may be interesting and show the thought process behind some of the code, but it is not necessary for the project to run properly.
 
-This was an archived project from OneDrive, and images of the Properties windows for each file in the project were added for historical accuracy.
+This was an archived project from OneDrive, and images of the Properties windows for each file in the project were added for historical accuracy. (adding currently)
 
 # General Description
 
