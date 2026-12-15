@@ -3,6 +3,12 @@ A small C++ program that happens to be somewhat applicable to a Forge of Empires
 
 Disclaimer: I do not play Forge of Empires, but my brother does, and he showed me a dice minigame that I found interesting, which is why I created the program.
 
+# Other Notes
+
+There is also an image of some sketch work I did when planning out part of the project. It may be interesting and show the thought process behind some of the code, but it is not necessary for the project to run properly.
+
+This was an archived project from OneDrive, and images of the Properties windows for each file in the project were added for historical accuracy.
+
 # General Description
 
 The program will display the expected values of keeping various groups of dice in a Forge of Empires dice minigame. It will calculate the optimal dice to keep for each count and display them in a row.
