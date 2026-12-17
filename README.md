@@ -1,4 +1,4 @@
-# 2026-forge-dice-minigame-calculator
+# 2026-cpp-forge-dice-minigame-calculator
 A small C++ program that happens to be somewhat applicable to a Forge of Empires dice minigame. I created this while attending a C++ class, MTH 4300 during the Spring 2026 semester, but as a personal side project that was not related to the class itself. Details of the class can be found at https://imomath.com/bmath/index.cgi?page=m4300M.
 
 Disclaimer: I do not play Forge of Empires, but my brother does, and he showed me a dice minigame that I found interesting, which is why I created the program.
